@@ -5,10 +5,11 @@ No ads. We never sell your information.
 
 Everything J-Dawgs Industries makes, in one place:
 
-## Human Hands — real people, real tasks (LIVE in Springfield, MO)
-Real people hired for real tasks: house checks, pick up & deliver, yard work, moving help, in-person visits. Workers set their own price and keep 100% of it, plus 100% of tips. Posters pay their price + 15% — that's the whole cost. Photo proof on jobs. 12 founding workers signed up; our first paid job is already done end to end.
-- Work as a Hand: https://jdawgsindustries.com/human-hands/work.html
-- Post a job: https://jdawgsindustries.com/human-hands/board.html
+## Human Hands — Springfield, MO
+
+Post a house check, pickup, yard job or moving task in the Springfield metro. The poster sets the job price and pays a **20% platform fee** on top. The worker keeps **100% of the posted price and 100% of tips**. The worker sends photo proof for the poster to review before payment.
+
+[Post a job](https://humanhands.digital/board.html) · [Work as a Hand](https://humanhands.digital/work.html) · [Pricing](https://humanhands.digital/pricing.html)
 
 ## The J-Dawgs Arcade — games
 Hustle City #1 ($1.99) and Hustle City #2 ($4.99), playable in your browser. Developers: list your game for a $19.99 one-time fee (paid only after it passes screening) + 3% of sales forever — you keep 97%.
